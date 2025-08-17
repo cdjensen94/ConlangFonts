@@ -1,0 +1,12 @@
+{
+    "@metadata": { "authors": [ "Christian Daniel Jensen", "Onika" ] },
+    "conlangfonts-desc": "Lets admins upload and manage custom fonts for constructed languages, and use <conlang> tag.",
+    "conlangfonts-fontfile": "Font file (.woff2 or .ttf)",
+    "conlangfonts-langname": "Language name",
+    "conlangfonts-htmlclass": "HTML class (optional, defaults to language name)",
+    "specialpages-group-conlangfonts": "Language tools",
+    "conlangfonts": "Conlang Fonts",
+    "conlangfonts-summary": "Upload or manage fictional language fonts for use with <conlang> tags.",
+    "right-manageconlangfonts": "Manage conlang fonts"
+
+}

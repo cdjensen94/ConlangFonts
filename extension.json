@@ -1,0 +1,39 @@
+{
+    "name": "ConlangFonts",
+    "version": "1.0.1",
+    "author": "Christian Daniel Jensen & Onika",
+    "descriptionmsg": "conlangfonts-desc",
+    "type": "specialpage",
+    "SpecialPages": {
+        "ConlangFonts": "MediaWiki\\Extension\\ConlangFonts\\SpecialConlangFonts"
+    },
+    "AutoloadClasses": {
+        "MediaWiki\\Extension\\ConlangFonts\\SpecialConlangFonts": "includes/SpecialConlangFonts.php",
+        "MediaWiki\\Extension\\ConlangFonts\\FontManager": "includes/FontManager.php",
+        "MediaWiki\\Extension\\ConlangFonts\\TagHandler": "includes/TagHandler.php",
+        "MediaWiki\\Extension\\ConlangFonts\\Storage": "includes/Storage.php"
+    },
+    "Hooks": {
+        "ParserFirstCallInit": "MediaWiki\\Extension\\ConlangFonts\\TagHandler::onParserFirstCallInit",
+        "BeforePageDisplay": "MediaWiki\\Extension\\ConlangFonts\\FontManager::onBeforePageDisplay",
+        "LoadExtensionSchemaUpdates": "MediaWiki\\Extension\\ConlangFonts\\Hooks::onLoadExtensionSchemaUpdates"
+    },
+    "LoadExtensionSchemaUpdates": "MediaWiki\\Extension\\ConlangFonts\\Hooks::onLoadExtensionSchemaUpdates",
+    "Rights": {
+        "manageconlangfonts": {
+            "descriptionmsg": "right-manageconlangfonts",
+            "group": "conlangfonts-admins"
+        }
+    },    "MessagesDirs": {
+        "ConlangFonts": [
+            "i18n"
+        ]
+    },
+    "LoadSchemaFiles": true,
+    "SchemaFiles": {
+        "mysql": "sql/tables-generated.sql",
+        "sqlite": "sql/tables-generated.sql",
+        "postgres": "sql/tables-generated.sql"
+    },
+    "manifest_version": 2
+}
